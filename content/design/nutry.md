@@ -11,7 +11,9 @@ image_caption: "NutrY companion toys and tablet game"
 
 ## Project Overview
 
-We designed NutrY for families returning home after a child's hospital stay. Children play daily games with a companion toy, while parents use an app to plan meals, track routines and share a recovery report with their child's doctor.
+We designed NutrY, a gamified product-service system that combines interactive toys, a tablet game and a parent app to support children’s 21-day gastrointestinal recovery at home after hospital discharge.
+
+Through questionnaires, semi-structured interviews, cultural probes and a co-design workshop, we explored how families manage recovery at home. Parents’ need for daily guidance, children’s preference for playful interactions and clinicians’ need for structured records informed the design of personalised schedules, game-based activities and progress reports.
 
 {{< youtube GQ3lj1IvXsA >}}
 
