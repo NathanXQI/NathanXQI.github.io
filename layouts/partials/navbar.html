@@ -1,10 +1,22 @@
 <!-- Navigation Bar -->
 <nav class="navbar">
   <div class="nav-container">
+    <a class="site-wordmark" href="/">Xiang Qi<span> / Design &amp; Research</span></a>
     <div class="nav-links">
       <a href="/" class="nav-link {{ if .IsHome }}active{{ end }}">About</a>
       <a href="/publications/" class="nav-link {{ if eq .Section "publications" }}active{{ end }}">Publication</a>
       <a href="/design/" class="nav-link {{ if eq .Section "design" }}active{{ end }}">Design</a>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.6 8.6 0 1 0 20.5 14.2Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></svg>
+      </button>
     </div>
   </div>
 </nav>
+<script>
+  document.querySelector('.theme-toggle').addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem('site-theme', next);
+  });
+</script>

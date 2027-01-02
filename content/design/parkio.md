@@ -1,5 +1,6 @@
 ---
 title: "PARKIO"
+card_image: "/img/parkio/list-cover.png"
 layout: "single-detail"
 date: "2023-01-01"
 team_project: true

@@ -1,5 +1,6 @@
 ---
 title: "Tourco:)"
+card_image: "/img/tourco/list-cover.png"
 layout: "single-detail"
 date: "2022-01-01"
 team_project: true

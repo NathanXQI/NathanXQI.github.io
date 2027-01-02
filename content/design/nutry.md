@@ -1,5 +1,6 @@
 ---
 title: "NutrY"
+card_image: "/img/nutry/list-cover.png"
 layout: "single-detail"
 date: "2023-07-01"
 team_project: true

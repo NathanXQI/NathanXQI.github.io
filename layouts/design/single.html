@@ -32,7 +32,7 @@
                   {{ end }}
                 </div>
               </div>
-              <img src="{{ .Params.featured_image }}" alt="{{ .Title }}" class="design-image" />
+              <img src="{{ .Params.card_image | default .Params.featured_image }}" alt="{{ .Title }}" class="design-image" />
             </div>
           </a>
           {{ end }} {{ end }}
