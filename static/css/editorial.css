@@ -1,4 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  .navbar { view-transition-name: site-nav; }
+  ::view-transition-group(*) { animation: none; }
+  ::view-transition-old(site-nav) { display: none; }
+  ::view-transition-new(site-nav),
+  ::view-transition-old(root) { animation: none; mix-blend-mode: normal; }
+  ::view-transition-new(root) { animation: page-in 100ms ease-out; mix-blend-mode: normal; }
+  @keyframes page-in { from { opacity: 0; } }
+}
+html { scrollbar-gutter: stable; }
 :root{color-scheme:light;--ink:#242a27;--muted:#69716c;--line:#e2e7e2;--green:#176b45}
 body,.design-body,.publications-body{background:#fafbf9!important;color:var(--ink)!important;font-family:"DM Sans",sans-serif!important;font-size:15px;line-height:1.75}
 .navbar{background:#fafbf9!important;border-bottom:1px solid var(--line);padding:22px 0!important;position:relative}
@@ -6,7 +16,7 @@ body,.design-body,.publications-body{background:#fafbf9!important;color:var(--in
 .site-wordmark{font:600 15px "DM Sans",sans-serif;color:var(--ink)!important;text-decoration:none!important}
 .site-wordmark span{font-size:11px;color:#838c85;font-weight:400;margin-left:8px}
 .navbar .nav-container .nav-links{display:flex;gap:34px!important}
-.navbar .nav-container .nav-links .nav-link{font:500 12px "DM Sans",sans-serif;color:#69716c!important;text-decoration:none;padding:8px 0}
+.navbar .nav-container .nav-links .nav-link{font:500 12px "Crimson Pro",Georgia,serif;color:#69716c!important;text-decoration:none;padding:8px 0;border-bottom:1px solid transparent;transition:color .15s}
 .navbar .nav-container .nav-links .nav-link.active{color:var(--green)!important;border-bottom:1px solid var(--green)}
 h1,h2,h3,h4{color:var(--ink)!important;letter-spacing:0!important}
 .design-page,.publications-page,.design-detail-page{padding-top:80px!important}
@@ -42,6 +52,11 @@ h1,h2,h3,h4{color:var(--ink)!important;letter-spacing:0!important}
 .wrapper header .avatar img{width:100%!important;padding:0!important;border:0!important;box-shadow:none!important;border-radius:3px!important}
 .wrapper header position,.wrapper header h4,.wrapper header email{font:400 12px/1.6 "DM Sans",sans-serif!important;color:var(--muted)!important}
 .wrapper section{max-width:690px;font-size:15px;line-height:1.85}
+.wrapper section :is(#education, #teaching, #awards) + ul {
+  list-style: none;
+  padding-inline-start: 0;
+  margin-inline-start: 0;
+}
 .wrapper section h2{font:400 25px/1.35 "Libre Baskerville",serif!important;border-bottom:1px solid var(--line);padding-bottom:15px;margin:46px 0 18px}
 .wrapper section h2:first-child{margin-top:0}
 .wrapper section a{color:var(--green)}
