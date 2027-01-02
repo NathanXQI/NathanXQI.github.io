@@ -1,5 +1,12 @@
 <meta charset="UTF-8" />
+<meta name="color-scheme" content="light dark" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style>
+  html { --page-bg: #fafbf9; color-scheme: light; }
+  html[data-theme="dark"] { --page-bg: #202522; color-scheme: dark; }
+  html, html body { background: var(--page-bg) !important; }
+  html::view-transition { background: var(--page-bg); }
+</style>
 <script>
   (() => {
     const preferred = () => {
@@ -9,7 +16,12 @@
       } catch (_) {}
       return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     };
-    const syncTheme = () => { document.documentElement.dataset.theme = preferred(); };
+    const scheme = document.querySelector('meta[name="color-scheme"]');
+    const syncTheme = () => {
+      const theme = preferred();
+      scheme.content = theme;
+      document.documentElement.dataset.theme = theme;
+    };
     syncTheme();
     window.addEventListener('pageshow', syncTheme);
     window.addEventListener('storage', event => {
@@ -17,10 +29,6 @@
     });
   })();
 </script>
-<style>
-  html { background: #fafbf9; color-scheme: light; }
-  html[data-theme="dark"] { background: #202522; color-scheme: dark; }
-</style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,500;1,600&amp;display=swap" />
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>

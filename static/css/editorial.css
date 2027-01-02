@@ -6,12 +6,14 @@
   ::view-transition-new(site-nav),
   ::view-transition-old(root) { animation: none; mix-blend-mode: normal; }
   ::view-transition-new(root) { animation: page-in 100ms ease-out; mix-blend-mode: normal; }
+  html[data-theme="dark"]::view-transition-old(root) { display: none; }
+  html[data-theme="dark"]::view-transition-new(root) { animation: none; }
   @keyframes page-in { from { opacity: 0; } }
 }
 html { scrollbar-gutter: stable; }
-:root{color-scheme:light;--ink:#242a27;--muted:#69716c;--line:#e2e7e2;--green:#176b45}
-body,.design-body,.publications-body{background:#fafbf9!important;color:var(--ink)!important;font-family:"DM Sans",sans-serif!important;font-size:15px;line-height:1.75}
-.navbar{background:#fafbf9!important;border-bottom:1px solid var(--line);padding:22px 0!important;position:relative}
+:root{--ink:#242a27;--muted:#69716c;--line:#e2e7e2;--green:#176b45}
+body,.design-body,.publications-body{color:var(--ink)!important;font-family:"DM Sans",sans-serif!important;font-size:15px;line-height:1.75}
+.navbar{background:var(--page-bg)!important;border-bottom:1px solid var(--line);padding:22px 0!important;position:relative}
 .navbar .nav-container{max-width:1200px!important;padding:0 28px!important;margin:auto;display:flex;align-items:center;justify-content:space-between}
 @media(max-width:360px){.navbar .nav-container{padding:0 8px!important;gap:4px!important}.navbar .nav-container .nav-links{gap:6px!important}}
 .navbar .nav-container .nav-links{display:flex;gap:34px!important}
@@ -75,7 +77,6 @@ body, body :not(i):not(svg):not(path):not(circle):not(.ai):not(.fab):not(.fas) {
 .theme-toggle svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .theme-toggle .icon-sun{display:none}
 html[data-theme="dark"]{color-scheme:dark;--ink:#e8ebe5;--muted:#b4bcb5;--line:#424b46;--green:#8bd4a5}
-html[data-theme="dark"] body,html[data-theme="dark"] .design-body,html[data-theme="dark"] .publications-body,html[data-theme="dark"] .navbar{background:#202522!important}
 html[data-theme="dark"] .theme-toggle .icon-sun{display:block}
 html[data-theme="dark"] .theme-toggle .icon-moon{display:none}
 html[data-theme="dark"] .navbar .nav-container .nav-links .nav-link{color:#b4bcb5!important}
