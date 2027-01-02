@@ -10,7 +10,7 @@
       <div class="design-detail-header">
         <div class="design-meta">
           <h1 class="design-title">{{ .Title }}</h1>
-          <span class="design-year">{{ .Date.Format "2006" }}</span>
+          <span class="design-year">{{ if .Params.team_project }}<span class="project-type">Team Project &middot; </span>{{ end }}{{ .Date.Format "2006" }}</span>
         </div>
         <div class="design-description">{{ .Params.description }}</div>
         <div class="design-tags">
