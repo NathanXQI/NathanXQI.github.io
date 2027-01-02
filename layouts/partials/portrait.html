@@ -1,4 +1,4 @@
-<button type="button" class="site-portrait play" style="display:none" aria-label="Replay portrait animation" title="Replay animation">
+<a href="/" class="site-portrait play" data-section="{{ . }}" aria-label="Xiang Qi home" title="Home">
   <svg aria-hidden="true" viewBox="0 0 916 916">
     <image href="/img/favicon.png" width="916" height="916"/>
     <g class="blink">
@@ -20,7 +20,7 @@
     <circle cx="28" cy="14" r="2.1"/>
   </svg>
   {{ end }}
-</button>
+</a>
 <script>
   (() => {
     const portrait = document.currentScript.previousElementSibling;
@@ -32,7 +32,6 @@
     portrait.addEventListener('pointerenter', event => {
       if (event.pointerType === 'mouse') replay();
     });
-    portrait.addEventListener('click', replay);
     window.addEventListener('pageshow', event => {
       if (event.persisted) replay();
     });

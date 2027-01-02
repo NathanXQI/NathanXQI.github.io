@@ -15,9 +15,6 @@ I’m a third-year Ph.D. student in [Design](https://www.polyu.edu.hk/sd/) at [T
 - **2022-2023** M.Des. in Service Design, The Hong Kong Polytechnic University, Hong Kong SAR, China
 - **2017-2022** B.Fa. in Product Design, Central Academy of Fine Arts (CAFA), Beijing, China
 
-## Teaching
-- **2024** Transdisciplinary Innovation Design, School of Design, Central Academy of Fine Arts
-
 ## Awards
 - **2025** “PD in HCI” received the ["Best Paper Honorable Mention Award"](https://programs.sigchi.org/chi/2025/program/content/189475) CHI ’25.
 

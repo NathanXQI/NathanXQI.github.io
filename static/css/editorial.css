@@ -13,8 +13,7 @@ html { scrollbar-gutter: stable; }
 body,.design-body,.publications-body{background:#fafbf9!important;color:var(--ink)!important;font-family:"DM Sans",sans-serif!important;font-size:15px;line-height:1.75}
 .navbar{background:#fafbf9!important;border-bottom:1px solid var(--line);padding:22px 0!important;position:relative}
 .navbar .nav-container{max-width:1200px!important;padding:0 28px!important;margin:auto;display:flex;align-items:center;justify-content:space-between}
-.site-wordmark{font:600 15px "DM Sans",sans-serif;color:var(--ink)!important;text-decoration:none!important}
-.site-wordmark span{font-size:11px;color:#838c85;font-weight:400;margin-left:8px}
+@media(max-width:360px){.navbar .nav-container{padding:0 8px!important;gap:4px!important}.navbar .nav-container .nav-links{gap:6px!important}}
 .navbar .nav-container .nav-links{display:flex;gap:34px!important}
 .navbar .nav-container .nav-links .nav-link{font:500 12px "Crimson Pro",Georgia,serif;color:#69716c!important;text-decoration:none;padding:8px 0;border-bottom:1px solid transparent;transition:color .15s}
 .navbar .nav-container .nav-links .nav-link.active{color:var(--green)!important;border-bottom:1px solid var(--green)}
@@ -52,7 +51,7 @@ h1,h2,h3,h4{color:var(--ink)!important;letter-spacing:0!important}
 .wrapper header .avatar img{width:100%!important;padding:0!important;border:0!important;box-shadow:none!important;border-radius:3px!important}
 .wrapper header position,.wrapper header h4,.wrapper header email{font:400 12px/1.6 "DM Sans",sans-serif!important;color:var(--muted)!important}
 .wrapper section{max-width:690px;font-size:15px;line-height:1.85}
-.wrapper section :is(#education, #teaching, #awards) + ul {
+.wrapper section :is(#education, #awards) + ul {
   list-style: none;
   padding-inline-start: 0;
   margin-inline-start: 0;
@@ -67,11 +66,11 @@ h1,h2,h3,h4{color:var(--ink)!important;letter-spacing:0!important}
 .design-detail-header .design-description{font:400 15px/1.7 "DM Sans",sans-serif!important}
 .design-tags,.design-year,.image-caption,figcaption{font-family:"DM Sans",sans-serif!important}
 @media(max-width:960px){.wrapper{padding:42px 24px!important}.wrapper header{position:static!important;float:none!important;width:auto!important;max-width:220px;margin-bottom:55px}.wrapper section{max-width:none!important;border:0!important;padding:0!important}}
-@media(max-width:600px){.navbar .nav-container{padding:0 18px!important;gap:14px}.site-wordmark span{display:none}.navbar .nav-container .nav-links{gap:15px!important}.navbar .nav-container .nav-links .nav-link{font-size:11px}.design-page,.publications-page,.design-detail-page{padding:52px 20px 40px!important}.design-header h1,.publications-header h1,.design-detail-header h1{font-size:30px!important}.design-content .design-grid{grid-template-columns:1fr!important;gap:42px!important}.wrapper section h2{font-size:23px!important}}
+@media(max-width:600px){.navbar .nav-container{padding:0 18px!important;gap:14px}.navbar .nav-container .nav-links{gap:15px!important}.navbar .nav-container .nav-links .nav-link{font-size:11px}.design-page,.publications-page,.design-detail-page{padding:52px 20px 40px!important}.design-header h1,.publications-header h1,.design-detail-header h1{font-size:30px!important}.design-content .design-grid{grid-template-columns:1fr!important;gap:42px!important}.wrapper section h2{font-size:23px!important}}
 
 /* One serif family across the preview, with icon fonts preserved. */
 body, body :not(i):not(svg):not(path):not(circle):not(.ai):not(.fab):not(.fas) { font-family: "Crimson Pro", Georgia, serif !important; }
-.design-content .design-item .design-tags .tag,.design-content .design-item .design-description,.design-content .design-item .design-year,.design-content .design-item .design-category,.design-detail-content .design-content-body,.design-detail-content .design-content-body h3,.design-detail-header .design-description,.navbar .nav-container .nav-links .nav-link,.site-wordmark,.wrapper header h4,.wrapper header email,.publication-authors,.publication-venue {font-family:"Crimson Pro",Georgia,serif!important}
+.design-content .design-item .design-tags .tag,.design-content .design-item .design-description,.design-content .design-item .design-year,.design-content .design-item .design-category,.design-detail-content .design-content-body,.design-detail-content .design-content-body h3,.design-detail-header .design-description,.navbar .nav-container .nav-links .nav-link,.wrapper header h4,.wrapper header email,.publication-authors,.publication-venue {font-family:"Crimson Pro",Georgia,serif!important}
 .theme-toggle{display:grid;place-items:center;width:30px;height:30px;padding:5px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer}
 .theme-toggle svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .theme-toggle .icon-sun{display:none}
@@ -84,15 +83,15 @@ html[data-theme="dark"] .navbar .nav-container .nav-links .nav-link.active{color
 html[data-theme="dark"] .design-content .design-item .design-image{background:#303a33}
 html[data-theme="dark"] .design-content .design-item .design-tags .tag{background:#303c34;color:#c2d4c5!important}
 html[data-theme="dark"] .wrapper header h4,html[data-theme="dark"] .wrapper header email{color:var(--muted)!important}
-@media(max-width:600px){.navbar .nav-container .nav-links{gap:10px!important}.theme-toggle{width:28px;height:28px;flex:none}}
+@media(max-width:600px){.navbar .nav-container .nav-links{gap:10px!important}.theme-toggle{width:36px;height:36px;flex:none}}
 
 /* Keep supporting information legible alongside the serif type. */
 body,.design-body,.publications-body,.wrapper section,.design-detail-content .design-content-body{font-size:17px!important}
-.navbar .nav-container .nav-links .nav-link,.site-wordmark span,.wrapper header position,.wrapper header h4,.wrapper header email,.design-content .design-item .design-year,.design-content .design-item .design-tags .tag,.publication-title .pdf-link,.google-scholar-link,.design-header h1:before,.publications-header h1:before{font-size:14px!important}
+.navbar .nav-container .nav-links .nav-link,.wrapper header position,.wrapper header h4,.wrapper header email,.design-content .design-item .design-year,.design-content .design-item .design-tags .tag,.publication-title .pdf-link,.google-scholar-link,.design-header h1:before,.publications-header h1:before{font-size:14px!important}
 .design-content .design-item .design-description,.publication-authors,.publication-venue,.design-detail-header .design-description{font-size:16px!important}
 .design-content .design-item .design-category,.publication-title{font-size:19px!important}
 .pub-row .badge,.pub-row .conference,.pub-row .venue{font-size:14px!important}
-@media(max-width:600px){.navbar .nav-container .nav-links{gap:9px!important}.navbar .nav-container .nav-links .nav-link{font-size:14px!important}.site-wordmark{font-size:15px!important}}
+@media(max-width:600px){.navbar .nav-container .nav-links{gap:9px!important}.navbar .nav-container .nav-links .nav-link{font-size:14px!important}}
 
 /* Explicit theme colors override the original site's system-theme rules. */
 html[data-theme] .wrapper section,
@@ -123,13 +122,12 @@ html[data-theme] .wrapper section p,
 html[data-theme] .design-detail-content .design-content-body p,
 html[data-theme] .design-detail-header .design-description,
 html[data-theme] .design-detail-header .project-type {color:var(--ink)!important}
-html[data-theme] .site-wordmark span {color:var(--muted)!important}
 html[data-theme] .design-detail-content figcaption p {color:var(--muted)!important}
 html[data-theme] .publications ol.bibliography li .abbr abbr {background:#176b45!important;color:#fff!important}
 html[data-theme="light"] .design-content .design-item .design-tags .tag {color:#435c4e!important}
 
 /* Keep navigation visible while the page content scrolls. */
-.navbar{position:fixed!important;top:0;left:0;right:0;z-index:1000;box-sizing:border-box}
+.navbar{position:fixed!important;top:0;left:0;right:0;z-index:1000;box-sizing:border-box;padding:16px 0!important}
 body{padding-top:78px!important}
 .wrapper section{padding-top:0}
 #about-me{scroll-margin-top:100px}
