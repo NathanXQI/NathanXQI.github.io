@@ -1,21 +1,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
-{{ if .Site.Params.favicon }}
-<link rel="icon" type="image/png" href="{{ .Site.Params.favicon | relURL }}" />
-{{ end }} {{ if .Site.Params.favicon_dark }}
-<link
-  rel="icon"
-  type="image/png"
-  href="{{ .Site.Params.favicon_dark | relURL }}"
-  media="(prefers-color-scheme: dark)"
-/>
-{{ end }}
 <meta name="description" content="{{ .Site.Params.description }}" />
 <meta name="keywords" content="{{ .Site.Params.keywords }}" />
-{{ if .Site.Params.canonical }}
-<link rel="canonical" href="{{ .Site.Params.canonical }}" />
-{{ end }} {{ $style := resources.Get "css/style.scss" | css.Sass | resources.Minify }}
+<link rel="canonical" href="{{ .Permalink }}" />
+{{ $style := resources.Get "css/style.scss" | css.Sass | resources.Minify }}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}" />
 
 {{ if eq .Section "publications" }} {{ $publicationsStyle := resources.Get "css/publications.scss" |

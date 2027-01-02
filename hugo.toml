@@ -1,4 +1,4 @@
-baseURL = "https://example.com"
+baseURL = "https://nathanxiangqi.com/"
 languageCode = "en-us"
 title = "Xiang (Nathan) Qi"
 
@@ -11,7 +11,6 @@ title = "Xiang (Nathan) Qi"
   # Search Engine Optimization (SEO)
   keywords = "minimal light"
   description = "A simple and elegant hugo theme for academic personal homepage"
-  canonical = "https://minimal-light-theme.yliu.me/"
 
   # Links
   google_scholar = "https://scholar.google.com/citations?user=CEDTeYoAAAAJ&hl=en"
@@ -20,8 +19,6 @@ title = "Xiang (Nathan) Qi"
 
   # Images
   avatar = "/img/nathan2026.jpg"
-  favicon = "/static/img/favicon.png"
-  favicon_dark = "/static/img/favicon-dark.png"
 
   # Other options
   enable_footnote = false

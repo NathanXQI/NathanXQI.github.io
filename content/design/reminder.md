@@ -1,7 +1,7 @@
 ---
 title: "Reinvent Reminder"
 layout: "single-detail"
-date: "2023-01-01"
+date: "2022-01-01"
 description: "The design reimagines everyday objects as tangible cues, encouraging hands-on making to foster reflection on digital well-being and our relationship with technology"
 tags: ["Digital Well-being", "Tangible Interaction", "Creative Reminders"]
 featured_image: "/img/reminder_1.jpg"
