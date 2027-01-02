@@ -5,6 +5,12 @@
       <ellipse cx="705" cy="457" rx="45" ry="58" fill="#f8b777"/>
       <path d="M676 458 Q706 482 734 453" fill="none" stroke="#302315" stroke-width="16" stroke-linecap="round"/>
     </g>
+    <clipPath id="portrait-lens">
+      <ellipse cx="710" cy="452" rx="83" ry="99"/>
+    </clipPath>
+    <g clip-path="url(#portrait-lens)">
+      <path class="glint" stroke="white" stroke-width="32" d="M743 340L649 560 M786 340L692 560"/>
+    </g>
   </svg>
   {{ if eq . "publications" }}
   <svg aria-hidden="true" class="bubble" viewBox="0 0 40 32">
