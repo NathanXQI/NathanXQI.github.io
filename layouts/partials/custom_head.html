@@ -1,10 +1,21 @@
 <link rel="icon" type="image/png" href="/img/favicon.png" sizes="916x916" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <link rel="manifest" href="/site.webmanifest" />
-<link rel="stylesheet" href="/css/editorial.css?v=1" />
+<link rel="stylesheet" href="/css/editorial.css?v=3" />
 <script>
   (() => {
-    const saved = localStorage.getItem('site-theme');
-    document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    const preferred = () => {
+      try {
+        const saved = localStorage.getItem('site-theme') || localStorage.getItem('preview-theme');
+        if (saved === 'dark' || saved === 'light') return saved;
+      } catch (_) {}
+      return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    };
+    const syncTheme = () => { document.documentElement.dataset.theme = preferred(); };
+    syncTheme();
+    window.addEventListener('pageshow', syncTheme);
+    window.addEventListener('storage', event => {
+      if (event.key === 'site-theme' || event.key === null) syncTheme();
+    });
   })();
 </script>
