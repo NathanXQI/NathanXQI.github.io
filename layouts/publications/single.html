@@ -8,11 +8,12 @@
 
     <div class="publications-page">
       <div class="publications-header">
-        <h1>
+        <h1 class="portrait-heading">
           Publications
           <a href="{{ .Site.Params.google_scholar }}" target="_blank" class="google-scholar-link"
             >[Google Scholar]</a
           >
+          {{ partial "portrait.html" "publications" }}
         </h1>
       </div>
 
