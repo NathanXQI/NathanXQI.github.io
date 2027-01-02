@@ -20,7 +20,7 @@ body,.design-body,.publications-body{background:#fafbf9!important;color:var(--in
 h1,h2,h3,h4{color:var(--ink)!important;letter-spacing:0!important}
 .design-page,.publications-page,.design-detail-page{padding-top:80px!important}
 .design-page{max-width:1200px!important}
-.design-header,.publications-header{border-bottom:1px solid #cdd7cf;padding-bottom:28px;margin-bottom:38px!important}
+.design-header,.publications-header{border-bottom:0;padding-bottom:28px;margin-bottom:38px!important}
 .design-header h1,.publications-header h1,.design-detail-header h1{font:400 42px/1.25 "Libre Baskerville",serif!important;margin:0!important}
 .design-header h1:before,.publications-header h1:before{display:block;font:600 10px/1.5 "DM Sans",sans-serif;color:var(--green);letter-spacing:0;margin-bottom:18px}
 .design-header h1:before,.publications-header h1:before{content:none}
