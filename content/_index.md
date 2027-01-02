@@ -13,8 +13,8 @@ I’m a third-year Ph.D. student in [Design](https://www.polyu.edu.hk/sd/) at [T
 - **Design Methods:** Participatory Design and Co-Design
 
 ## Education
-- **2024-Present**  Ph.D. in Design, The Hong Kong Polytechnic University, Hong Kong, China
-- **2022-2023** M.Des. in Service Design, The HongKong Polytechnic University, Hong Kong, China
+- **2024-Present**  Ph.D. in Design, The Hong Kong Polytechnic University, Hong Kong SAR, China
+- **2022-2023** M.Des. in Service Design, The Hong Kong Polytechnic University, Hong Kong SAR, China
 - **2017-2022** B.Fa. in Product Design, Central Academy of Fine Arts (CAFA), Beijing, China
 
 ## Teaching
