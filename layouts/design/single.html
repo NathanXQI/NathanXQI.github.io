@@ -23,8 +23,8 @@
                   <span class="design-year">{{ .Date.Format "2006" }}</span>
                 </div>
                 <div class="design-description">
-                  {{ if gt (len .Params.description) 140 }} {{ substr .Params.description 0 140
-                  }}... {{ else }} {{ .Params.description }} {{ end }}
+                  {{ $description := .Params.card_description | default .Params.description }}
+                  {{ if gt (len $description) 140 }}{{ substr $description 0 140 }}...{{ else }}{{ $description }}{{ end }}
                 </div>
                 <div class="design-tags">
                   {{ range .Params.tags }}
